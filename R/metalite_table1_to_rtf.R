@@ -15,7 +15,7 @@ metalite_table1_to_rtf <- function(
     col_rel_width = NULL){
 
   # prepare input
-  tbl <- lapply(tbl[[1]], reactable_to_df)
+  tbl <- lapply(x[[1]], reactable_to_df)
 
   colheader <- attr(tbl[[1]], "column_header")
   tbl <- do.call(rbind, tbl)
